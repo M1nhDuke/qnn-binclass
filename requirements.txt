@@ -1,0 +1,8 @@
+# torch + torchvision are not listed: install the build for your machine first (CPU: see .github/workflows/ci.yml)
+qiskit==2.6.3
+qiskit-machine-learning==0.9.1
+scikit-learn
+numpy
+matplotlib
+pylatexenc
+pytest
